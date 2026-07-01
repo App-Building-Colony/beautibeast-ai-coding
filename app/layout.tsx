@@ -1,5 +1,6 @@
 import "./globals.css";
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Agent-Sentinel • Supply-Chain Swarm",
@@ -11,6 +12,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className="dark">
       <body className="min-h-screen bg-obsidian text-zinc-100 antialiased socket-grid">
         {children}
+        <Analytics />
       </body>
     </html>
   );
